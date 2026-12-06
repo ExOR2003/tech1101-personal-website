@@ -835,3 +835,166 @@ footer a {
         animation: none !important;
     }
 }
+
+
+/* =========================================
+   Advanced Website Features
+   ========================================= */
+
+
+/* 24. Light Mode Theme */
+
+body.light-mode {
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --surface-dark: #e2e8f0;
+    --primary: #2563eb;
+    --accent: #1d4ed8;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+    --success: #15803d;
+    --error: #b91c1c;
+}
+
+.light-mode .hero {
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #ffffff,
+        #e2e8f0
+    );
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.light-mode .hero h1 {
+    color: #0f172a;
+}
+
+.light-mode .hero p {
+    color: #475569;
+}
+
+.light-mode .hero .subtitle {
+    color: #1d4ed8;
+}
+
+.light-mode .card:nth-child(1) h3 {
+    color: #c2410c;
+}
+
+.light-mode .card:nth-child(2) h3 {
+    color: #1d4ed8;
+}
+
+.light-mode .card:nth-child(3) h3 {
+    color: #854d0e;
+}
+
+.light-mode .card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* 25. Theme Toggle Button */
+
+#theme-toggle {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+#theme-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+
+/* 26. Live Search Styling */
+
+.search-container {
+    background-color: var(--surface-dark);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.search-container label {
+    color: var(--accent);
+    margin-top: 0;
+}
+
+#cheat-search {
+    margin: 10px 0;
+}
+
+#search-count {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.cheat-table tr[hidden] {
+    display: none;
+}
+
+
+/* 27. Back-to-Top Button */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 24px;
+    background-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+}
+
+#back-to-top[hidden] {
+    display: none;
+}
+
+#back-to-top:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-4px);
+}
+
+
+/* 28. Responsive Advanced Features */
+
+@media (max-width: 768px) {
+
+    #theme-toggle {
+        font-size: 0.8rem;
+        padding: 7px 12px;
+    }
+
+    .search-container {
+        padding: 15px;
+    }
+
+    #back-to-top {
+        bottom: 15px;
+        right: 15px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #back-to-top:hover {
+        transform: none;
+    }
+}

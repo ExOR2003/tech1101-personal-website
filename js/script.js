@@ -395,3 +395,177 @@ if (quizForm) {
 
     });
 }
+
+
+/* 7. Light and Dark Mode */
+
+const navigation = document.querySelector("nav");
+
+if (navigation) {
+
+    const themeButton = document.createElement("button");
+
+    themeButton.type = "button";
+    themeButton.id = "theme-toggle";
+
+    navigation.appendChild(themeButton);
+
+    let savedTheme = "dark";
+
+    try {
+        savedTheme = localStorage.getItem("exor-theme") || "dark";
+    } catch (error) {
+        // Continue if browser storage is unavailable
+    }
+
+    function applyTheme(theme) {
+
+        const isLight = theme === "light";
+
+        document.body.classList.toggle("light-mode", isLight);
+
+        themeButton.textContent =
+            isLight ? "Dark Mode" : "Light Mode";
+
+        themeButton.setAttribute(
+            "aria-label",
+            isLight ? "Switch to dark mode" : "Switch to light mode"
+        );
+
+        try {
+            localStorage.setItem("exor-theme", theme);
+        } catch (error) {
+            // The theme still works without saved preferences
+        }
+    }
+
+    applyTheme(savedTheme);
+
+    themeButton.addEventListener("click", function () {
+
+        const isLight =
+            document.body.classList.contains("light-mode");
+
+        applyTheme(isLight ? "dark" : "light");
+
+    });
+}
+
+
+/* 8. Live Cheat Sheet Search */
+
+const referenceTable =
+    document.querySelector(".reference-section .cheat-table");
+
+if (referenceTable) {
+
+    const tableContainer =
+        referenceTable.closest(".table-container");
+
+    const searchContainer = document.createElement("div");
+
+    searchContainer.className = "search-container";
+
+    const searchLabel = document.createElement("label");
+
+    searchLabel.htmlFor = "cheat-search";
+    searchLabel.textContent = "Search Concepts";
+
+    const searchInput = document.createElement("input");
+
+    searchInput.type = "search";
+    searchInput.id = "cheat-search";
+    searchInput.placeholder =
+        "Search concepts, descriptions or code...";
+
+    const searchCount = document.createElement("p");
+
+    searchCount.id = "search-count";
+    searchCount.setAttribute("role", "status");
+
+    searchContainer.appendChild(searchLabel);
+    searchContainer.appendChild(searchInput);
+    searchContainer.appendChild(searchCount);
+
+    tableContainer.before(searchContainer);
+
+    const rows =
+        referenceTable.querySelectorAll("tbody tr");
+
+    function filterConcepts() {
+
+        const searchTerm =
+            searchInput.value.toLowerCase().trim();
+
+        let visibleCount = 0;
+
+        rows.forEach(function (row) {
+
+            const rowText =
+                row.textContent.toLowerCase();
+
+            const matches =
+                rowText.includes(searchTerm);
+
+            row.hidden = !matches;
+
+            if (matches) {
+                visibleCount++;
+            }
+
+        });
+
+        searchCount.textContent =
+            "Showing " + visibleCount +
+            " of " + rows.length + " concepts.";
+
+        if (visibleCount === 0) {
+
+            searchCount.textContent =
+                "No matching concepts found.";
+
+        }
+    }
+
+    searchInput.addEventListener("input", filterConcepts);
+
+    filterConcepts();
+}
+
+
+/* 9. Back-to-Top Button */
+
+const backToTop = document.createElement("button");
+
+backToTop.type = "button";
+backToTop.id = "back-to-top";
+backToTop.textContent = "↑";
+backToTop.hidden = true;
+
+backToTop.setAttribute("aria-label", "Back to top");
+
+document.body.appendChild(backToTop);
+
+function updateBackToTop() {
+
+    backToTop.hidden = window.scrollY <= 400;
+
+}
+
+window.addEventListener("scroll", updateBackToTop);
+
+backToTop.addEventListener("click", function () {
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+        top: 0,
+        behavior: reducedMotion ? "instant" : "smooth"
+    });
+
+});
+
+updateBackToTop();
+
