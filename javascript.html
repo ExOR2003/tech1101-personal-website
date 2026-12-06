@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JavaScript cheat sheet with essential concepts and interactive demonstrations.">
+    <title>JavaScript Cheat Sheet | ExOR</title>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ExOR.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html.html">HTML</a></li>
+                <li><a href="css.html">CSS</a></li>
+                <li><a href="javascript.html" aria-current="page">JavaScript</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="hero">
+
+            <p class="subtitle">Module 03 | Web Programming</p>
+
+            <h1>JavaScript Cheat Sheet</h1>
+
+            <p>
+                JavaScript is a programming language used to
+                make websites dynamic, interactive, and
+                responsive to user actions.
+            </p>
+
+        </section>
+
+        <!-- About JavaScript -->
+        <section class="about">
+
+            <h2>What is JavaScript?</h2>
+
+            <p>
+                JavaScript works alongside HTML and CSS to
+                create interactive websites. HTML provides
+                structure, CSS controls appearance, and
+                JavaScript adds functionality.
+            </p>
+
+            <h3>Why Learn JavaScript?</h3>
+
+            <ul>
+                <li>Create interactive web applications.</li>
+                <li>Respond to user actions and events.</li>
+                <li>Modify HTML content dynamically.</li>
+                <li>Validate user input.</li>
+                <li>Perform calculations and process data.</li>
+            </ul>
+
+        </section>
+
+        <!-- JavaScript Reference Table -->
+        <section class="reference-section">
+
+            <h2>25 Essential JavaScript Concepts</h2>
+
+            <div class="table-container">
+
+                <table class="cheat-table">
+
+                    <caption>
+                        JavaScript concepts, descriptions and code examples
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">Concept</th>
+                            <th scope="col">Description</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Let</td>
+                            <td>Declares a block-scoped variable.</td>
+                            <td><code>let score = 10;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Const</td>
+                            <td>Declares a variable that cannot be reassigned.</td>
+                            <td><code>const pi = 3.14;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>String</td>
+                            <td>Represents textual information.</td>
+                            <td><code>let name = "ExOR";</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Number</td>
+                            <td>Represents numeric values.</td>
+                            <td><code>let total = 100;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td>Boolean</td>
+                            <td>Represents true or false.</td>
+                            <td><code>let isReady = true;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>Arithmetic Operators</td>
+                            <td>Perform mathematical calculations.</td>
+                            <td><code>let result = 10 + 5;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>Comparison Operators</td>
+                            <td>Compare two values.</td>
+                            <td><code>10 === 10</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>Logical Operators</td>
+                            <td>Combine or negate conditions.</td>
+                            <td><code>true &amp;&amp; false</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>9</td>
+                            <td>If Statement</td>
+                            <td>Executes code when a condition is true.</td>
+                            <td><code>if (score &gt; 5) { console.log(score); }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>10</td>
+                            <td>If Else</td>
+                            <td>Executes alternative code based on a condition.</td>
+                            <td><code>if (score &gt;= 50) { pass(); } else { retry(); }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>11</td>
+                            <td>For Loop</td>
+                            <td>Repeats code using a loop counter.</td>
+                            <td><code>for (let i = 0; i &lt; 5; i++) { console.log(i); }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>12</td>
+                            <td>While Loop</td>
+                            <td>Repeats code while a condition is true.</td>
+                            <td><code>while (count &lt; 5) { count++; }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>13</td>
+                            <td>Array</td>
+                            <td>Stores multiple values in one variable.</td>
+                            <td><code>let skills = ["HTML", "CSS", "JS"];</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>14</td>
+                            <td>Array Push</td>
+                            <td>Adds an item to the end of an array.</td>
+                            <td><code>skills.push("Git");</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>15</td>
+                            <td>Array Length</td>
+                            <td>Returns the number of array elements.</td>
+                            <td><code>skills.length;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>16</td>
+                            <td>Object</td>
+                            <td>Stores information as key-value pairs.</td>
+                            <td><code>const user = { name: "ExOR" };</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>17</td>
+                            <td>Function</td>
+                            <td>Defines a reusable block of code.</td>
+                            <td><code>function add(a, b) { return a + b; }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>18</td>
+                            <td>Console Log</td>
+                            <td>Displays information in the browser console.</td>
+                            <td><code>console.log("Hello World");</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>19</td>
+                            <td>getElementById</td>
+                            <td>Selects an HTML element using its ID.</td>
+                            <td><code>document.getElementById("result");</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>20</td>
+                            <td>querySelector</td>
+                            <td>Selects the first matching HTML element.</td>
+                            <td><code>document.querySelector(".card");</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>21</td>
+                            <td>textContent</td>
+                            <td>Reads or changes an element's text.</td>
+                            <td><code>element.textContent = "Welcome";</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>22</td>
+                            <td>Event Listener</td>
+                            <td>Runs a function when an event occurs.</td>
+                            <td><code>button.addEventListener("click", greet);</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>23</td>
+                            <td>String Length</td>
+                            <td>Returns the length of a string.</td>
+                            <td><code>"Hello".length;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>24</td>
+                            <td>Uppercase Method</td>
+                            <td>Converts text into uppercase letters.</td>
+                            <td><code>"hello".toUpperCase();</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>25</td>
+                            <td>JSON</td>
+                            <td>Converts JavaScript data into JSON text.</td>
+                            <td><code>JSON.stringify(user);</code></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Counter Demonstration -->
+        <section class="example-section">
+
+            <h2>Interactive Counter</h2>
+
+            <p>
+                This demonstration uses variables, functions,
+                click events, and DOM manipulation.
+            </p>
+
+            <div class="example-output">
+
+                <p id="counter-value" aria-live="polite">0</p>
+
+                <div class="button-group">
+
+                    <button type="button" id="decrease-btn">
+                        Decrease
+                    </button>
+
+                    <button type="button" id="reset-counter-btn">
+                        Reset
+                    </button>
+
+                    <button type="button" id="increase-btn">
+                        Increase
+                    </button>
+
+                </div>
+
+            </div>
+
+            <pre><code>let count = 0;
+
+function increase() {
+    count++;
+    document.getElementById("counter-value")
+        .textContent = count;
+}</code></pre>
+
+        </section>
+
+        <!-- Calculator Demonstration -->
+        <section class="example-section">
+
+            <h2>JavaScript Calculator</h2>
+
+            <p>
+                This calculator demonstrates mathematical
+                operators, functions, conditions, and input handling.
+            </p>
+
+            <div class="example-output">
+
+                <label for="number-one">First Number:</label>
+
+                <input type="number" id="number-one"
+                       placeholder="Enter first number" step="any">
+
+                <label for="number-two">Second Number:</label>
+
+                <input type="number" id="number-two"
+                       placeholder="Enter second number" step="any">
+
+                <label for="operator">Operation:</label>
+
+                <select id="operator">
+                    <option value="add">Addition (+)</option>
+                    <option value="subtract">Subtraction (-)</option>
+                    <option value="multiply">Multiplication (*)</option>
+                    <option value="divide">Division (/)</option>
+                </select>
+
+                <button type="button" id="calculate-btn">
+                    Calculate
+                </button>
+
+                <p id="calculator-result" role="status">
+                    Result: --
+                </p>
+
+            </div>
+
+            <pre><code>function add(a, b) {
+    return a + b;
+}
+
+console.log(add(10, 5));</code></pre>
+
+        </section>
+
+        <!-- String Analyzer -->
+        <section class="example-section">
+
+            <h2>String Analyzer</h2>
+
+            <p>
+                Enter sample text to demonstrate JavaScript
+                string properties and methods.
+            </p>
+
+            <div class="example-output">
+
+                <label for="text-input">Enter Sample Text:</label>
+
+                <textarea id="text-input" rows="4"
+                          placeholder="Enter some text..."></textarea>
+
+                <button type="button" id="analyze-btn">
+                    Analyze Text
+                </button>
+
+                <div id="string-result" aria-live="polite">
+
+                    <p>Character Count: <span id="character-count">0</span></p>
+
+                    <p>Word Count: <span id="word-count">0</span></p>
+
+                    <p>Uppercase: <span id="uppercase-result">--</span></p>
+
+                    <p>Lowercase: <span id="lowercase-result">--</span></p>
+
+                </div>
+
+            </div>
+
+            <pre><code>let text = "Hello World";
+
+console.log(text.length);
+console.log(text.toUpperCase());
+console.log(text.toLowerCase());</code></pre>
+
+        </section>
+
+        <!-- Color Changer -->
+        <section class="example-section">
+
+            <h2>Background Color Changer</h2>
+
+            <p>
+                JavaScript can dynamically modify CSS styles
+                using the Document Object Model.
+            </p>
+
+            <div class="example-output">
+
+                <div id="color-preview">
+                    Color Preview
+                </div>
+
+                <label for="color-picker">Choose a Color:</label>
+
+                <input type="color" id="color-picker"
+                       value="#2563eb">
+
+                <button type="button" id="change-color-btn">
+                    Apply Color
+                </button>
+
+                <button type="button" id="reset-color-btn">
+                    Reset Color
+                </button>
+
+            </div>
+
+            <pre><code>document.getElementById("color-preview")
+    .style.backgroundColor = "blue";</code></pre>
+
+        </section>
+
+        <!-- JavaScript Knowledge Quiz -->
+        <section class="example-section">
+
+            <h2>Test Your JavaScript Knowledge</h2>
+
+            <p>
+                Select the correct answer and check your understanding.
+            </p>
+
+            <form id="quiz-form">
+
+                <fieldset>
+
+                    <legend>
+                        Which keyword declares a variable
+                        that cannot be reassigned?
+                    </legend>
+
+                    <p>
+                        <label>
+                            <input type="radio" name="quiz-answer"
+                                   value="let" required>
+                            let
+                        </label>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="radio" name="quiz-answer"
+                                   value="const">
+                            const
+                        </label>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="radio" name="quiz-answer"
+                                   value="var">
+                            var
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <button type="submit">
+                    Check Answer
+                </button>
+
+                <button type="reset">
+                    Reset Quiz
+                </button>
+
+                <p id="quiz-result" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Best Practices -->
+        <section class="about">
+
+            <h2>JavaScript Best Practices</h2>
+
+            <ul>
+                <li>Use meaningful variable and function names.</li>
+                <li>Use let and const appropriately.</li>
+                <li>Organize code into reusable functions.</li>
+                <li>Validate input before performing calculations.</li>
+                <li>Use comments to explain important logic.</li>
+                <li>Keep JavaScript in an external file.</li>
+                <li>Test and debug code using browser developer tools.</li>
+                <li>Prefer strict equality when comparing values.</li>
+            </ul>
+
+        </section>
+
+        <!-- References -->
+        <section class="reference-section">
+
+            <h2>References and Learning Resources</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+                       target="_blank" rel="noopener noreferrer">
+                        MDN Web Docs - JavaScript
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/js/"
+                       target="_blank" rel="noopener noreferrer">
+                        W3Schools - JavaScript Tutorial
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://javascript.info/"
+                       target="_blank" rel="noopener noreferrer">
+                        The Modern JavaScript Tutorial
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 ExOR | TECH1101 Final Project</p>
+
+        <a href="https://github.com/ExOR2003/tech1101-personal-website"
+           target="_blank" rel="noopener noreferrer">
+            View GitHub Repository
+        </a>
+
+    </footer>
+
+</body>
+</html>
