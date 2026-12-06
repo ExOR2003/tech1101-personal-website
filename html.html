@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="HTML cheat sheet with essential tags and examples.">
+
     <title>HTML Cheat Sheet | ExOR</title>
-    
+
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -31,19 +32,25 @@
 
         <!-- Page Introduction -->
         <section class="hero">
+
             <p class="subtitle">Module 01 | Web Structure</p>
+
             <h1>HTML Cheat Sheet</h1>
+
             <p>
                 HyperText Markup Language (HTML) is used to
                 structure and organize content on websites.
                 This cheat sheet contains essential HTML
                 elements and examples.
             </p>
+
         </section>
 
         <!-- Introduction -->
         <section class="about">
+
             <h2>What is HTML?</h2>
+
             <p>
                 HTML is the foundation of web development.
                 It defines the structure of a webpage using
@@ -58,6 +65,7 @@
                 <li>Supports accessible web content.</li>
                 <li>Works together with CSS and JavaScript.</li>
             </ul>
+
         </section>
 
         <!-- HTML Reference Table -->
@@ -68,7 +76,10 @@
             <div class="table-container">
 
                 <table class="cheat-table">
-                    <caption>HTML elements, descriptions and code examples</caption>
+
+                    <caption>
+                        HTML elements, descriptions and code examples
+                    </caption>
 
                     <thead>
                         <tr>
@@ -222,6 +233,7 @@
                         </tr>
 
                     </tbody>
+
                 </table>
 
             </div>
@@ -233,7 +245,9 @@
 
             <h2>Practical HTML Example</h2>
 
-            <p>A basic HTML5 document contains the following structure:</p>
+            <p>
+                A basic HTML5 document contains the following structure:
+            </p>
 
             <pre><code>&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
@@ -250,48 +264,90 @@
             <h3>Example Output</h3>
 
             <div class="example-output">
+
                 <h4>Hello World</h4>
+
                 <p>This is my first webpage.</p>
+
             </div>
 
         </section>
 
-        <!-- Form Demonstration -->
+        <!-- Improved HTML Form and Validation -->
         <section class="example-section">
 
             <h2>HTML Form and Validation Demo</h2>
 
             <p>
                 This example demonstrates labels, input fields,
-                dropdown menus and built-in HTML validation.
-                Use fictional information when testing.
+                dropdown menus, HTML validation and JavaScript
+                error handling. Use fictional information when testing.
+                No information is collected or submitted.
             </p>
 
             <form id="demo-form">
 
+                <!-- Name Input -->
                 <label for="name">Example Name:</label>
-                <input type="text" id="name"
-                       placeholder="Sample User" required>
 
+                <input type="text"
+                       id="name"
+                       placeholder="Sample User"
+                       required>
+
+                <!-- Email Input with Improved Validation -->
                 <label for="email">Example Email:</label>
-                <input type="email" id="email"
-                       placeholder="user@example.com" required>
 
+                <input type="email"
+                       id="email"
+                       placeholder="user@example.com"
+                       pattern="[^@\s]+@[^@\s]+[.][A-Za-z]{2,}"
+                       title="Enter a complete email address, such as user@example.com"
+                       required>
+
+                <!-- Technology Selection -->
                 <label for="topic">Favorite Web Technology:</label>
 
                 <select id="topic" required>
+
                     <option value="">Select a topic</option>
                     <option value="html">HTML</option>
                     <option value="css">CSS</option>
                     <option value="javascript">JavaScript</option>
+
                 </select>
 
-                <button type="submit">Test Validation</button>
-                <button type="reset">Reset</button>
+                <!-- Form Buttons -->
+                <button type="submit">
+                    Test Validation
+                </button>
 
+                <button type="reset">
+                    Reset
+                </button>
+
+                <!-- JavaScript Feedback Message -->
                 <p id="form-message" role="status"></p>
 
             </form>
+
+            <h3>How Form Validation Works</h3>
+
+            <ul>
+                <li>The required attribute prevents empty submissions.</li>
+                <li>The email input type checks basic email formatting.</li>
+                <li>The pattern attribute requires a domain extension.</li>
+                <li>JavaScript performs an additional email format check.</li>
+                <li>JavaScript prevents unnecessary page refreshes.</li>
+                <li>Feedback messages display validation results.</li>
+            </ul>
+
+            <h3>Example Email Validation Code</h3>
+
+            <pre><code>&lt;input type="email"
+       id="email"
+       pattern="[^@\s]+@[^@\s]+[.][A-Za-z]{2,}"
+       required&gt;</code></pre>
 
         </section>
 
@@ -307,6 +363,7 @@
                 <li>Use proper indentation and readable code.</li>
                 <li>Associate form labels with input fields.</li>
                 <li>Maintain a logical heading structure.</li>
+                <li>Validate user input before processing it.</li>
                 <li>Validate HTML code before publishing.</li>
             </ul>
 
@@ -318,6 +375,7 @@
             <h2>References and Learning Resources</h2>
 
             <ul>
+
                 <li>
                     <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
                        target="_blank" rel="noopener noreferrer">
@@ -338,6 +396,7 @@
                         W3C HTML Validator
                     </a>
                 </li>
+
             </ul>
 
         </section>
@@ -346,12 +405,14 @@
 
     <!-- Footer -->
     <footer>
+
         <p>&copy; 2026 ExOR | TECH1101 Final Project</p>
 
         <a href="https://github.com/ExOR2003/tech1101-personal-website"
            target="_blank" rel="noopener noreferrer">
             View GitHub Repository
         </a>
+
     </footer>
 
 </body>
