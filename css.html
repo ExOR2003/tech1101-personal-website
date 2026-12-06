@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CSS cheat sheet with essential properties and practical examples.">
+    <title>CSS Cheat Sheet | ExOR</title>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ExOR.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html.html">HTML</a></li>
+                <li><a href="css.html" aria-current="page">CSS</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="hero">
+            <p class="subtitle">Module 02 | Web Design</p>
+
+            <h1>CSS Cheat Sheet</h1>
+
+            <p>
+                Cascading Style Sheets (CSS) is used to control
+                the appearance, layout, colors, and responsiveness
+                of websites.
+            </p>
+        </section>
+
+        <!-- About CSS -->
+        <section class="about">
+
+            <h2>What is CSS?</h2>
+
+            <p>
+                CSS transforms basic HTML documents into
+                attractive and organized websites. It separates
+                website presentation from HTML content.
+            </p>
+
+            <h3>Why Learn CSS?</h3>
+
+            <ul>
+                <li>Improve website appearance.</li>
+                <li>Create consistent layouts.</li>
+                <li>Support different screen sizes.</li>
+                <li>Add transitions and visual effects.</li>
+                <li>Improve the overall user experience.</li>
+            </ul>
+
+        </section>
+
+        <!-- CSS Reference Table -->
+        <section class="reference-section">
+
+            <h2>25 Essential CSS Concepts</h2>
+
+            <div class="table-container">
+
+                <table class="cheat-table">
+
+                    <caption>
+                        CSS properties, selectors and code examples
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">Property or Concept</th>
+                            <th scope="col">Description</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Color</td>
+                            <td>Changes the text color.</td>
+                            <td><code>color: blue;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Background Color</td>
+                            <td>Changes the background color.</td>
+                            <td><code>background-color: navy;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Font Size</td>
+                            <td>Controls the size of text.</td>
+                            <td><code>font-size: 18px;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Font Family</td>
+                            <td>Defines the font used for text.</td>
+                            <td><code>font-family: Arial, sans-serif;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td>Font Weight</td>
+                            <td>Controls the thickness of text.</td>
+                            <td><code>font-weight: bold;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>Text Align</td>
+                            <td>Controls horizontal text alignment.</td>
+                            <td><code>text-align: center;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>Margin</td>
+                            <td>Creates space outside an element.</td>
+                            <td><code>margin: 20px;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>Padding</td>
+                            <td>Creates space inside an element.</td>
+                            <td><code>padding: 15px;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>9</td>
+                            <td>Border</td>
+                            <td>Adds a border around an element.</td>
+                            <td><code>border: 1px solid black;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>10</td>
+                            <td>Border Radius</td>
+                            <td>Creates rounded corners.</td>
+                            <td><code>border-radius: 10px;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>11</td>
+                            <td>Width</td>
+                            <td>Defines the width of an element.</td>
+                            <td><code>width: 100%;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>12</td>
+                            <td>Height</td>
+                            <td>Defines the height of an element.</td>
+                            <td><code>height: 200px;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>13</td>
+                            <td>Display</td>
+                            <td>Controls how an element participates in layout.</td>
+                            <td><code>display: block;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>14</td>
+                            <td>Flexbox</td>
+                            <td>Arranges elements along one dimension.</td>
+                            <td><code>display: flex;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>15</td>
+                            <td>CSS Grid</td>
+                            <td>Creates rows and columns.</td>
+                            <td><code>display: grid;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>16</td>
+                            <td>Justify Content</td>
+                            <td>Controls alignment along the main axis in Flexbox.</td>
+                            <td><code>justify-content: center;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>17</td>
+                            <td>Align Items</td>
+                            <td>Controls alignment along the cross axis in Flexbox.</td>
+                            <td><code>align-items: center;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>18</td>
+                            <td>Position</td>
+                            <td>Controls how an element is positioned.</td>
+                            <td><code>position: relative;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>19</td>
+                            <td>Box Shadow</td>
+                            <td>Adds a shadow around an element.</td>
+                            <td><code>box-shadow: 0 4px 10px #999;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>20</td>
+                            <td>Opacity</td>
+                            <td>Controls the transparency of an element.</td>
+                            <td><code>opacity: 0.8;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>21</td>
+                            <td>Transition</td>
+                            <td>Smoothly changes a CSS property.</td>
+                            <td><code>transition: background-color 0.3s;</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>22</td>
+                            <td>Transform</td>
+                            <td>Moves, rotates or scales an element.</td>
+                            <td><code>transform: scale(1.05);</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>23</td>
+                            <td>Hover Selector</td>
+                            <td>Applies styles when a pointer hovers over an element.</td>
+                            <td><code>button:hover { color: blue; }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>24</td>
+                            <td>Class Selector</td>
+                            <td>Selects elements with a specific class.</td>
+                            <td><code>.card { padding: 20px; }</code></td>
+                        </tr>
+
+                        <tr>
+                            <td>25</td>
+                            <td>Media Query</td>
+                            <td>Applies styles based on device or viewport conditions.</td>
+                            <td><code>@media (max-width: 768px) { ... }</code></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- CSS Box Model -->
+        <section class="example-section">
+
+            <h2>The CSS Box Model</h2>
+
+            <p>
+                Every HTML element is represented by a box.
+                The CSS box model consists of four main layers.
+            </p>
+
+            <ol>
+                <li><strong>Content:</strong> Text or images inside the element.</li>
+                <li><strong>Padding:</strong> Space surrounding the content.</li>
+                <li><strong>Border:</strong> Boundary surrounding the padding.</li>
+                <li><strong>Margin:</strong> Space outside the border.</li>
+            </ol>
+
+            <div class="box-model-demo">
+                Margin
+                <div class="box-border">
+                    Border
+                    <div class="box-padding">
+                        Padding
+                        <div class="box-content">
+                            Content
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <pre><code>.example {
+    margin: 20px;
+    border: 2px solid blue;
+    padding: 15px;
+    width: 200px;
+    box-sizing: border-box;
+}</code></pre>
+
+        </section>
+
+        <!-- Flexbox Demonstration -->
+        <section class="example-section">
+
+            <h2>Flexbox Demonstration</h2>
+
+            <p>
+                Flexbox makes it easier to align and distribute
+                elements within a container.
+            </p>
+
+            <pre><code>.flex-demo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}</code></pre>
+
+            <div class="flex-demo">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+
+        </section>
+
+        <!-- Grid Demonstration -->
+        <section class="example-section">
+
+            <h2>CSS Grid Demonstration</h2>
+
+            <p>
+                CSS Grid allows developers to organize content
+                using rows and columns.
+            </p>
+
+            <pre><code>.grid-demo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}</code></pre>
+
+            <div class="grid-demo">
+                <div class="demo-item">Grid Item 1</div>
+                <div class="demo-item">Grid Item 2</div>
+                <div class="demo-item">Grid Item 3</div>
+                <div class="demo-item">Grid Item 4</div>
+            </div>
+
+        </section>
+
+        <!-- Visual Effects -->
+        <section class="example-section">
+
+            <h2>CSS Hover and Transition Effects</h2>
+
+            <p>
+                Hover over the demonstration button to see
+                how CSS transitions can create visual effects.
+            </p>
+
+            <button type="button" class="hover-demo">
+                Hover Over Me
+            </button>
+
+            <pre><code>.hover-demo {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    transition: transform 0.3s,
+                background-color 0.3s;
+}
+
+.hover-demo:hover {
+    transform: scale(1.05);
+    background-color: royalblue;
+}</code></pre>
+
+        </section>
+
+        <!-- Responsive Design -->
+        <section class="example-section">
+
+            <h2>Responsive Web Design</h2>
+
+            <p>
+                Responsive websites adapt their layouts to
+                different devices, including desktops, tablets
+                and mobile phones.
+            </p>
+
+            <pre><code>@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+}</code></pre>
+
+            <div class="table-container">
+
+                <table class="cheat-table">
+
+                    <caption>Example responsive design breakpoints</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Device</th>
+                            <th scope="col">Screen Width</th>
+                            <th scope="col">Layout</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Mobile</td>
+                            <td>Up to 480px</td>
+                            <td>Single column</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tablet</td>
+                            <td>481px - 768px</td>
+                            <td>Flexible layout</td>
+                        </tr>
+
+                        <tr>
+                            <td>Laptop</td>
+                            <td>769px - 1200px</td>
+                            <td>Multiple columns</td>
+                        </tr>
+
+                        <tr>
+                            <td>Desktop</td>
+                            <td>Above 1200px</td>
+                            <td>Wide layout</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Best Practices -->
+        <section class="about">
+
+            <h2>CSS Best Practices</h2>
+
+            <ul>
+                <li>Use an external CSS stylesheet.</li>
+                <li>Maintain consistent colors and typography.</li>
+                <li>Use meaningful class names.</li>
+                <li>Avoid unnecessary repeated styles.</li>
+                <li>Test layouts on different screen sizes.</li>
+                <li>Use Flexbox and Grid for modern layouts.</li>
+                <li>Maintain accessible text contrast.</li>
+            </ul>
+
+        </section>
+
+        <!-- References -->
+        <section class="reference-section">
+
+            <h2>References and Learning Resources</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+                       target="_blank" rel="noopener noreferrer">
+                        MDN Web Docs - CSS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/css/"
+                       target="_blank" rel="noopener noreferrer">
+                        W3Schools - CSS Tutorial
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://jigsaw.w3.org/css-validator/"
+                       target="_blank" rel="noopener noreferrer">
+                        W3C CSS Validator
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 ExOR | TECH1101 Final Project</p>
+
+        <a href="https://github.com/ExOR2003/tech1101-personal-website"
+           target="_blank" rel="noopener noreferrer">
+            View GitHub Repository
+        </a>
+
+    </footer>
+
+</body>
+</html>
